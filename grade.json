@@ -2901,9 +2901,11 @@
       "arquivo": "suspiro-sem-motivo.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/suspiro-sem-motivo.mp4",
       "post_id": "6b088225f0a96d0f2181bc2a",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-11-28T12:00:00.000Z",
-      "criado_em": "2026-11-26T19:01:57.185Z"
+      "criado_em": "2026-11-26T19:01:57.185Z",
+      "publicado_em": "2026-11-28T12:04:13.706Z",
+      "link": "https://tiktok.com/@pqagenteeassim/video/7713191680064621845"
     },
     {
       "id": "tiktok-consumidor-site-falso-black-friday",
@@ -2915,9 +2917,11 @@
       "arquivo": "site-falso-black-friday.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/site-falso-black-friday.mp4",
       "post_id": "6b088225f0a96d0f2181bcde",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-11-28T12:00:00.000Z",
-      "criado_em": "2026-11-26T19:01:57.893Z"
+      "criado_em": "2026-11-26T19:01:57.893Z",
+      "publicado_em": "2026-11-28T12:04:31.251Z",
+      "link": "https://tiktok.com/@podeissoedu/video/7713191702629977352"
     },
     {
       "id": "instagram-comportamento-cafe-e-banheiro",
@@ -2949,9 +2953,11 @@
       "arquivo": "cafe-e-banheiro.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/cafe-e-banheiro.mp4",
       "post_id": "6b0882263accdac92cf12dd8",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-11-28T15:00:00.000Z",
-      "criado_em": "2026-11-26T19:01:58.669Z"
+      "criado_em": "2026-11-26T19:01:58.669Z",
+      "publicado_em": "2026-11-28T15:05:01.127Z",
+      "link": "https://tiktok.com/@pqagenteeassim/video/7713238213967842567"
     },
     {
       "id": "tiktok-consumidor-show-cancelado-reembolso",
@@ -2963,9 +2969,11 @@
       "arquivo": "show-cancelado-reembolso.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/show-cancelado-reembolso.mp4",
       "post_id": "6b0882271fa40915828d9247",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-11-28T15:00:00.000Z",
-      "criado_em": "2026-11-26T19:01:59.353Z"
+      "criado_em": "2026-11-26T19:01:59.353Z",
+      "publicado_em": "2026-11-28T15:04:35.710Z",
+      "link": "https://tiktok.com/@podeissoedu/video/7713238140441431314"
     },
     {
       "id": "instagram-comportamento-procurar-o-que-esta-na-mao",
