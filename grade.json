@@ -3009,9 +3009,11 @@
       "arquivo": "procurar-o-que-esta-na-mao.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/procurar-o-que-esta-na-mao.mp4",
       "post_id": "6b089129f0a96d0f2188d285",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-11-28T20:00:00.000Z",
-      "criado_em": "2026-11-26T20:06:01.347Z"
+      "criado_em": "2026-11-26T20:06:01.347Z",
+      "publicado_em": "2026-11-28T20:03:17.420Z",
+      "link": "https://tiktok.com/@pqagenteeassim/video/7713315186601413908"
     },
     {
       "id": "tiktok-consumidor-corte-de-luz-na-sexta",
@@ -3023,9 +3025,11 @@
       "arquivo": "corte-de-luz-na-sexta.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/corte-de-luz-na-sexta.mp4",
       "post_id": "6b089129f0a96d0f2188d2ef",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-11-28T20:00:00.000Z",
-      "criado_em": "2026-11-26T20:06:01.989Z"
+      "criado_em": "2026-11-26T20:06:01.989Z",
+      "publicado_em": "2026-11-28T20:03:06.772Z",
+      "link": "https://tiktok.com/@podeissoedu/video/7713315139130379541"
     }
   ]
 }
