@@ -2989,8 +2989,10 @@
       "arquivo": "procurar-o-que-esta-na-mao.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/procurar-o-que-esta-na-mao.mp4",
       "container_id": "18117893200946558",
-      "status": "preparando",
-      "criado_em": "2026-11-28T20:06:21.319Z"
+      "status": "sent",
+      "criado_em": "2026-11-28T20:06:21.319Z",
+      "post_id": "18079193393729422",
+      "publicado_em": "2026-11-28T20:07:11.943Z"
     },
     {
       "id": "instagram-consumidor-corte-de-luz-na-sexta",
