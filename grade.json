@@ -3349,8 +3349,10 @@
       "arquivo": "chorar-de-alegria.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/chorar-de-alegria.mp4",
       "container_id": "18118818265946558",
-      "status": "preparando",
-      "criado_em": "2026-12-01T19:20:48.636Z"
+      "status": "sent",
+      "criado_em": "2026-12-01T19:20:48.636Z",
+      "post_id": "17916437010659507",
+      "publicado_em": "2026-12-01T20:00:20.152Z"
     },
     {
       "id": "instagram-consumidor-loja-empurra-pro-fabricante",
