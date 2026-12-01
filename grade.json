@@ -3129,8 +3129,10 @@
       "arquivo": "golpe-revisao-do-13.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/golpe-revisao-do-13.mp4",
       "container_id": "17925674700306369",
-      "status": "preparando",
-      "criado_em": "2026-12-01T02:20:14.464Z"
+      "status": "sent",
+      "criado_em": "2026-12-01T02:20:14.464Z",
+      "post_id": "17921646531531794",
+      "publicado_em": "2026-12-01T02:20:46.013Z"
     },
     {
       "id": "tiktok-comportamento-pegar-o-celular-sem-motivo",
