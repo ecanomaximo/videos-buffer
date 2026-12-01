@@ -3189,8 +3189,10 @@
       "arquivo": "preco-diferente-no-caixa.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/preco-diferente-no-caixa.mp4",
       "container_id": "17925675741306369",
-      "status": "preparando",
-      "criado_em": "2026-12-01T02:32:13.236Z"
+      "status": "sent",
+      "criado_em": "2026-12-01T02:32:13.236Z",
+      "post_id": "18027369167927425",
+      "publicado_em": "2026-12-01T02:33:44.743Z"
     },
     {
       "id": "tiktok-comportamento-cantar-no-chuveiro",
