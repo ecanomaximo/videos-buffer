@@ -3265,9 +3265,11 @@
       "arquivo": "cansado-sem-esforco.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/cansado-sem-esforco.mp4",
       "post_id": "6b0e27b6cc53e2ea4f3970f2",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-01T12:00:00.000Z",
-      "criado_em": "2026-12-01T01:49:42.532Z"
+      "criado_em": "2026-12-01T01:49:42.532Z",
+      "publicado_em": "2026-12-01T12:04:33.486Z",
+      "link": "https://tiktok.com/@pqagenteeassim/video/7714304668649688326"
     },
     {
       "id": "tiktok-consumidor-mala-quebrada-no-voo",
@@ -3279,9 +3281,11 @@
       "arquivo": "mala-quebrada-no-voo.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/mala-quebrada-no-voo.mp4",
       "post_id": "6b0e27b63fa20eae53cb2ee2",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-01T12:00:00.000Z",
-      "criado_em": "2026-12-01T01:49:43.127Z"
+      "criado_em": "2026-12-01T01:49:43.127Z",
+      "publicado_em": "2026-12-01T12:04:49.873Z",
+      "link": "https://tiktok.com/@podeissoedu/video/7714304727755934984"
     },
     {
       "id": "instagram-comportamento-ver-rostos-nas-coisas",
@@ -3313,9 +3317,11 @@
       "arquivo": "ver-rostos-nas-coisas.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/ver-rostos-nas-coisas.mp4",
       "post_id": "6b0e27b780dc8b4d7f38edda",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-01T15:00:00.000Z",
-      "criado_em": "2026-12-01T01:49:43.833Z"
+      "criado_em": "2026-12-01T01:49:43.833Z",
+      "publicado_em": "2026-12-01T15:05:41.699Z",
+      "link": "https://tiktok.com/@pqagenteeassim/video/7714351484527185204"
     },
     {
       "id": "tiktok-consumidor-golpe-falso-procon",
@@ -3327,9 +3333,11 @@
       "arquivo": "golpe-falso-procon.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/golpe-falso-procon.mp4",
       "post_id": "6b0e27b880dc8b4d7f38f031",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-01T15:00:00.000Z",
-      "criado_em": "2026-12-01T01:49:44.349Z"
+      "criado_em": "2026-12-01T01:49:44.349Z",
+      "publicado_em": "2026-12-01T15:05:38.093Z",
+      "link": "https://tiktok.com/@podeissoedu/video/7714351541993442561"
     },
     {
       "id": "instagram-comportamento-chorar-de-alegria",
@@ -3551,7 +3559,11 @@
       "quando": "2026-12-03T09:00:00-03:00",
       "legenda": "Comente GELADEIRA com quantas vezes abriu a sua hoje. Muitas vezes não é fome, é tédio procurando estímulo.\n\nAbrir a geladeira sem fome costuma ser tédio: o cérebro busca uma recompensa rápida, e comida é das mais fáceis. Estudos sobre comer por tédio mostram que a gente come mais quando está entediado.\n\nO hábito também pesa: pausas na mesma hora do dia ensinam o corpo a fazer o mesmo caminho.\n\nTeste simples: fome de verdade aceita qualquer comida. Se só serve doce ou salgadinho, troque por uma volta, água ou uma música.\n\n#habitos #alimentacao #porqueagenteeassim",
       "arquivo": "abrir-a-geladeira-sem-fome.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/abrir-a-geladeira-sem-fome.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/abrir-a-geladeira-sem-fome.mp4",
+      "post_id": "6b0f1e099167db00b23b0664",
+      "status": "scheduled",
+      "agendado_para": "2026-12-03T12:00:00.000Z",
+      "criado_em": "2026-12-01T19:20:42.155Z"
     },
     {
       "id": "tiktok-consumidor-conta-de-agua-alta",
@@ -3561,7 +3573,11 @@
       "quando": "2026-12-03T09:00:00-03:00",
       "legenda": "Comente ÁGUA se sua conta subiu do nada. Teste: feche as torneiras e veja se o hidrômetro continua girando.\n\nConta de água muito acima do normal? Faça o teste: feche todas as torneiras e registros de uso e olhe o hidrômetro. Se continuar girando, há vazamento na casa.\n\nSe não há vazamento, peça a revisão da conta à empresa de água e, se precisar, a aferição do hidrômetro (o teste que confere se ele mede certo). Anote todos os protocolos.\n\nSem solução, reclame na agência reguladora do seu estado e no Procon. Em São Paulo, as reclamações contra a Sabesp dispararam 229% após a privatização, segundo notícia de novembro de 2026.\n\n#contadeagua #direitodoconsumidor #podeissoedu",
       "arquivo": "conta-de-agua-alta.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/conta-de-agua-alta.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/conta-de-agua-alta.mp4",
+      "post_id": "6b0f1e0bdfc081cb313ade04",
+      "status": "scheduled",
+      "agendado_para": "2026-12-03T12:00:00.000Z",
+      "criado_em": "2026-12-01T19:20:43.380Z"
     },
     {
       "id": "instagram-comportamento-gostar-de-musica-triste",
@@ -3591,7 +3607,11 @@
       "quando": "2026-12-03T12:00:00-03:00",
       "legenda": "Comente FOSSA com a música triste que você mais ouve. A tristeza da música é segura: dá para sentir e parar.\n\nGostar de música triste é chamado de paradoxo da música triste. Uma explicação: a tristeza da música é segura, dá para senti-la sem a perda real por trás.\n\nRevisões de estudos (Sachs, Damasio e Habibi, 2015) apontam consolo, acolhimento, nostalgia e a beleza da música entre os motivos do prazer.\n\nSe a tristeza não passa, converse com alguém de confiança ou procure ajuda profissional. No Brasil, o CVV atende pelo 188.\n\n#musica #emocoes #porqueagenteeassim",
       "arquivo": "gostar-de-musica-triste.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/gostar-de-musica-triste.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/gostar-de-musica-triste.mp4",
+      "post_id": "6b0f1e0c710f7c470f02ff00",
+      "status": "scheduled",
+      "agendado_para": "2026-12-03T15:00:00.000Z",
+      "criado_em": "2026-12-01T19:20:44.557Z"
     },
     {
       "id": "tiktok-consumidor-golpe-falso-advogado",
@@ -3601,7 +3621,11 @@
       "quando": "2026-12-03T12:00:00-03:00",
       "legenda": "Comente ADVOGADO se já tentaram esse golpe com você. Número novo e taxa via Pix para liberar dinheiro de processo é golpe.\n\nNo golpe do falso advogado, criminosos usam dados públicos de processos para mandar mensagem como se fossem o seu advogado, dizendo que você ganhou e que precisa pagar uma taxa ou custas via Pix para liberar o dinheiro.\n\nConfirme sempre pelo telefone antigo do seu advogado, o que você já tinha. Dinheiro de processo não é liberado com Pix para terceiro.\n\nDenuncie o número, avise o advogado e, se já pagou, peça o MED ao banco na hora.\n\n#golpe #advogado #podeissoedu",
       "arquivo": "golpe-falso-advogado.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/golpe-falso-advogado.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/golpe-falso-advogado.mp4",
+      "post_id": "6b0f1e0d7b49d47061899478",
+      "status": "scheduled",
+      "agendado_para": "2026-12-03T15:00:00.000Z",
+      "criado_em": "2026-12-01T19:20:45.303Z"
     },
     {
       "id": "instagram-comportamento-lingua-pra-fora-concentrando",
