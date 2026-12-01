@@ -3053,8 +3053,10 @@
       "arquivo": "bocejo-contagioso.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/bocejo-contagioso.mp4",
       "container_id": "18118578949946558",
-      "status": "preparando",
-      "criado_em": "2026-12-01T01:49:51.374Z"
+      "status": "sent",
+      "criado_em": "2026-12-01T01:49:51.374Z",
+      "post_id": "17919013815507213",
+      "publicado_em": "2026-12-01T02:08:09.647Z"
     },
     {
       "id": "instagram-consumidor-sac-atendente-humano",
