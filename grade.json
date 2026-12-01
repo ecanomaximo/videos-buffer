@@ -3069,8 +3069,10 @@
       "arquivo": "sac-atendente-humano.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/sac-atendente-humano.mp4",
       "container_id": "17925672405306369",
-      "status": "preparando",
-      "criado_em": "2026-12-01T02:08:14.182Z"
+      "status": "sent",
+      "criado_em": "2026-12-01T02:08:14.182Z",
+      "post_id": "18151182568603908",
+      "publicado_em": "2026-12-01T02:09:06.082Z"
     },
     {
       "id": "tiktok-comportamento-bocejo-contagioso",
