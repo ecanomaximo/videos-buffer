@@ -3389,9 +3389,11 @@
       "arquivo": "chorar-de-alegria.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/chorar-de-alegria.mp4",
       "post_id": "6b0e27b880dc8b4d7f38f069",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-01T20:00:00.000Z",
-      "criado_em": "2026-12-01T01:49:45.009Z"
+      "criado_em": "2026-12-01T01:49:45.009Z",
+      "publicado_em": "2026-12-01T20:03:28.122Z",
+      "link": "https://tiktok.com/@pqagenteeassim/video/7714428428761533703"
     },
     {
       "id": "tiktok-consumidor-loja-empurra-pro-fabricante",
@@ -3403,9 +3405,11 @@
       "arquivo": "loja-empurra-pro-fabricante.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/loja-empurra-pro-fabricante.mp4",
       "post_id": "6b0e27b996b3c445a8ae5608",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-01T20:00:00.000Z",
-      "criado_em": "2026-12-01T01:49:45.760Z"
+      "criado_em": "2026-12-01T01:49:45.760Z",
+      "publicado_em": "2026-12-01T20:03:33.649Z",
+      "link": "https://tiktok.com/@podeissoedu/video/7714428503361359110"
     },
     {
       "id": "instagram-comportamento-roer-unhas",
@@ -3675,7 +3679,11 @@
       "quando": "2026-12-03T17:00:00-03:00",
       "legenda": "Comente LÍNGUA se faz essa cara quando se concentra. As áreas do cérebro de mão e de boca são vizinhas.\n\nBotar a língua para fora durante tarefas de precisão é comum, e há algumas hipóteses. Uma delas: no cérebro, as áreas que controlam mãos e boca são próximas, e movimento fino de mão pode puxar a língua junto.\n\nOutra: segurar a língua parada reduz uma fonte de distração. Um estudo com crianças (Forrester e Rodriguez, 2015) viu mais língua de fora em tarefas mais difíceis.\n\nA ciência ainda não tem resposta fechada.\n\n#cerebro #curiosidades #porqueagenteeassim",
       "arquivo": "lingua-pra-fora-concentrando.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/lingua-pra-fora-concentrando.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/lingua-pra-fora-concentrando.mp4",
+      "post_id": "6b0fdbb50ce02d2e2962c9a6",
+      "status": "scheduled",
+      "agendado_para": "2026-12-03T20:00:00.000Z",
+      "criado_em": "2026-12-02T08:49:58.116Z"
     },
     {
       "id": "tiktok-consumidor-brinquedo-sem-selo-inmetro",
@@ -3685,7 +3693,11 @@
       "quando": "2026-12-03T17:00:00-03:00",
       "legenda": "Comente SELO se vai dar brinquedo de Natal. Brinquedo para menores de 14 anos precisa do selo do Inmetro.\n\nBrinquedos para crianças de até 14 anos têm certificação obrigatória do Inmetro. O selo na embalagem mostra que o produto passou por ensaios de segurança, como peças pequenas que se soltam, tintas e pontas.\n\nConfira também a faixa etária indicada: brinquedo com peças pequenas não é para crianças menores de 3 anos, por risco de engasgo.\n\nVender brinquedo sem o selo é irregular. Dá para denunciar ao Inmetro e ao Procon.\n\n#natal #brinquedos #podeissoedu",
       "arquivo": "brinquedo-sem-selo-inmetro.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/brinquedo-sem-selo-inmetro.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/brinquedo-sem-selo-inmetro.mp4",
+      "post_id": "6b0fdbb6e026c1e1e2a13292",
+      "status": "scheduled",
+      "agendado_para": "2026-12-03T20:00:00.000Z",
+      "criado_em": "2026-12-02T08:49:58.884Z"
     },
     {
       "id": "instagram-comportamento-balancar-a-perna",
