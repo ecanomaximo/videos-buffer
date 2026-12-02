@@ -3473,8 +3473,10 @@
       "arquivo": "sono-depois-do-almoco.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/sono-depois-do-almoco.mp4",
       "container_id": "18119052892946558",
-      "status": "preparando",
-      "criado_em": "2026-12-02T16:08:49.456Z"
+      "status": "sent",
+      "criado_em": "2026-12-02T16:08:49.456Z",
+      "post_id": "17938571352142959",
+      "publicado_em": "2026-12-02T16:09:40.074Z"
     },
     {
       "id": "instagram-consumidor-golpe-aluguel-temporada",
