@@ -3489,8 +3489,10 @@
       "arquivo": "golpe-aluguel-temporada.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/golpe-aluguel-temporada.mp4",
       "container_id": "17925949488306369",
-      "status": "preparando",
-      "criado_em": "2026-12-02T16:09:44.835Z"
+      "status": "sent",
+      "criado_em": "2026-12-02T16:09:44.835Z",
+      "post_id": "18361200523218961",
+      "publicado_em": "2026-12-02T16:10:38.720Z"
     },
     {
       "id": "tiktok-comportamento-sono-depois-do-almoco",
