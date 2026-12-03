@@ -3593,8 +3593,10 @@
       "arquivo": "abrir-a-geladeira-sem-fome.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/abrir-a-geladeira-sem-fome.mp4",
       "container_id": "18119282710946558",
-      "status": "preparando",
-      "criado_em": "2026-12-03T13:16:49.452Z"
+      "status": "sent",
+      "criado_em": "2026-12-03T13:16:49.452Z",
+      "post_id": "18427222192157182",
+      "publicado_em": "2026-12-03T13:17:42.584Z"
     },
     {
       "id": "instagram-consumidor-conta-de-agua-alta",
