@@ -3681,9 +3681,11 @@
       "arquivo": "gostar-de-musica-triste.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/gostar-de-musica-triste.mp4",
       "post_id": "6b0f1e0c710f7c470f02ff00",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-03T15:00:00.000Z",
-      "criado_em": "2026-12-01T19:20:44.557Z"
+      "criado_em": "2026-12-01T19:20:44.557Z",
+      "publicado_em": "2026-12-03T15:06:51.036Z",
+      "link": "https://tiktok.com/@pqagenteeassim/video/7715094028596956436"
     },
     {
       "id": "tiktok-consumidor-golpe-falso-advogado",
@@ -3695,9 +3697,11 @@
       "arquivo": "golpe-falso-advogado.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/golpe-falso-advogado.mp4",
       "post_id": "6b0f1e0d7b49d47061899478",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-03T15:00:00.000Z",
-      "criado_em": "2026-12-01T19:20:45.303Z"
+      "criado_em": "2026-12-01T19:20:45.303Z",
+      "publicado_em": "2026-12-03T15:08:38.019Z",
+      "link": "https://tiktok.com/@podeissoedu/video/7715094384382954804"
     },
     {
       "id": "instagram-comportamento-lingua-pra-fora-concentrando",
@@ -3967,7 +3971,11 @@
       "quando": "2026-12-05T12:00:00-03:00",
       "legenda": "Comente VERGONHA se a sua aparece na hora de dormir. Sem distração, a mente revisita o que mexeu com a emoção.\n\nNa hora de dormir, sem distrações, a mente fica livre para vagar, e tende a voltar ao que teve carga emocional. Memórias com emoção forte ficam mais gravadas.\n\nA vergonha é uma emoção social: para nossos ancestrais, ser rejeitado pelo grupo era perigoso, e uma explicação é que o cérebro repassa esses momentos para evitar repetir o erro.\n\nOs outros lembram muito menos do seu mico do que você imagina (o efeito holofote). Anotar o pensamento num papel e voltar à respiração ajuda a soltar.\n\n#saudemental #sono #porqueagenteeassim",
       "arquivo": "vergonha-antiga-antes-de-dormir.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/vergonha-antiga-antes-de-dormir.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/vergonha-antiga-antes-de-dormir.mp4",
+      "post_id": "6b11b0f9b350f86725650c84",
+      "status": "scheduled",
+      "agendado_para": "2026-12-05T15:00:00.000Z",
+      "criado_em": "2026-12-03T18:12:10.106Z"
     },
     {
       "id": "tiktok-consumidor-golpe-limpa-nome",
@@ -3977,7 +3985,11 @@
       "quando": "2026-12-05T12:00:00-03:00",
       "legenda": "Comente NOME se vai renegociar dívida no fim de ano. Ninguém limpa seu nome por R$ 50 sem pagar a dívida.\n\nSites falsos de \"limpa nome\" e de renegociação de dívidas ganham força em novembro e dezembro. Eles copiam páginas conhecidas e prometem tirar o nome do cadastro de inadimplentes em 24 horas por uma taxa.\n\nNinguém limpa seu nome sem que a dívida seja paga ou negociada. Negocie só no app ou site oficial do credor ou do Serasa, digitando você mesmo o endereço.\n\nAntes de pagar o boleto do acordo, confira o beneficiário: tem de ser a empresa credora.\n\n#golpe #dividas #podeissoedu",
       "arquivo": "golpe-limpa-nome.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/golpe-limpa-nome.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/golpe-limpa-nome.mp4",
+      "post_id": "6b11b0fab350f86725650d81",
+      "status": "scheduled",
+      "agendado_para": "2026-12-05T15:00:00.000Z",
+      "criado_em": "2026-12-03T18:12:10.859Z"
     },
     {
       "id": "instagram-comportamento-dezembro-passa-rapido",
