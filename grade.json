@@ -3737,9 +3737,11 @@
       "arquivo": "lingua-pra-fora-concentrando.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/lingua-pra-fora-concentrando.mp4",
       "post_id": "6b0fdbb50ce02d2e2962c9a6",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-03T20:00:00.000Z",
-      "criado_em": "2026-12-02T08:49:58.116Z"
+      "criado_em": "2026-12-02T08:49:58.116Z",
+      "publicado_em": "2026-12-03T20:06:39.585Z",
+      "link": "https://tiktok.com/@pqagenteeassim/video/7715171019501194516"
     },
     {
       "id": "tiktok-consumidor-brinquedo-sem-selo-inmetro",
@@ -3751,9 +3753,11 @@
       "arquivo": "brinquedo-sem-selo-inmetro.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/brinquedo-sem-selo-inmetro.mp4",
       "post_id": "6b0fdbb6e026c1e1e2a13292",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-03T20:00:00.000Z",
-      "criado_em": "2026-12-02T08:49:58.884Z"
+      "criado_em": "2026-12-02T08:49:58.884Z",
+      "publicado_em": "2026-12-03T20:05:16.232Z",
+      "link": "https://tiktok.com/@podeissoedu/video/7715171002493209908"
     },
     {
       "id": "instagram-comportamento-balancar-a-perna",
@@ -4023,7 +4027,11 @@
       "quando": "2026-12-05T17:00:00-03:00",
       "legenda": "Comente DEZEMBRO se o seu ano passou voando. Rotina igual vira um borrão só na memória.\n\nA sensação de que o ano voou vem da memória: semanas parecidas se juntam num borrão, e quando olhamos para trás, poucas lembranças novas parecem pouco tempo.\n\nNa infância, muita coisa acontece pela primeira vez, e cada novidade vira lembrança. Por isso o ano parecia longo.\n\nDias cheios passam rápido na hora. Para o ano render na lembrança, novidade ajuda: lugares, caminhos e experiências novas criam marcos. A jornalista Claudia Hammond chama isso de paradoxo das férias.\n\n#curiosidades #fimdeano #porqueagenteeassim",
       "arquivo": "dezembro-passa-rapido.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/dezembro-passa-rapido.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/dezembro-passa-rapido.mp4",
+      "post_id": "6b127ae5bfab66921bd97030",
+      "status": "scheduled",
+      "agendado_para": "2026-12-05T20:00:00.000Z",
+      "criado_em": "2026-12-04T08:33:41.274Z"
     },
     {
       "id": "tiktok-consumidor-conta-bloqueada-sem-explicacao",
@@ -4033,7 +4041,11 @@
       "quando": "2026-12-05T17:00:00-03:00",
       "legenda": "Comente CONTA se já teve conta bloqueada do nada. Você tem direito de saber o motivo, por escrito.\n\nConta de rede social ou app bloqueada sem explicação? Quem usa a conta para trabalhar ou vender tem uma relação de consumo com a plataforma, e o Código de Defesa do Consumidor garante o direito à informação clara (art. 6º, III).\n\nPrimeiro, faça o recurso dentro do próprio app e peça o motivo por escrito. Guarde prints, e-mails e o registro do prejuízo.\n\nSem resposta, é possível ir à Justiça: há decisões mandando reativar contas bloqueadas sem motivo claro. Cada caso depende das provas.\n\n#redessociais #direitodoconsumidor #podeissoedu",
       "arquivo": "conta-bloqueada-sem-explicacao.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/conta-bloqueada-sem-explicacao.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/conta-bloqueada-sem-explicacao.mp4",
+      "post_id": "6b127ae5cdf2d3a04140f080",
+      "status": "scheduled",
+      "agendado_para": "2026-12-05T20:00:00.000Z",
+      "criado_em": "2026-12-04T08:33:42.099Z"
     }
   ]
 }
