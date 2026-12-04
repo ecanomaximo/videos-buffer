@@ -3901,8 +3901,10 @@
       "arquivo": "vicio-oculto-prazo.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/vicio-oculto-prazo.mp4",
       "container_id": "17926338399306369",
-      "status": "preparando",
-      "criado_em": "2026-12-04T20:00:17.697Z"
+      "status": "sent",
+      "criado_em": "2026-12-04T20:00:17.697Z",
+      "post_id": "18124097144470098",
+      "publicado_em": "2026-12-04T20:01:13.955Z"
     },
     {
       "id": "tiktok-comportamento-medo-de-atender-ligacao",
