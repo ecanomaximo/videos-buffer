@@ -3793,9 +3793,11 @@
       "arquivo": "balancar-a-perna.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/balancar-a-perna.mp4",
       "post_id": "6b10428b2d7a230724db3053",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-04T12:00:00.000Z",
-      "criado_em": "2026-12-02T16:08:43.779Z"
+      "criado_em": "2026-12-02T16:08:43.779Z",
+      "publicado_em": "2026-12-04T12:05:25.666Z",
+      "link": "https://tiktok.com/@pqagenteeassim/video/7715418396585676050"
     },
     {
       "id": "tiktok-consumidor-assento-pago-trocado",
@@ -3807,9 +3809,11 @@
       "arquivo": "assento-pago-trocado.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/assento-pago-trocado.mp4",
       "post_id": "6b10428c6b6400d5f7df94d5",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-04T12:00:00.000Z",
-      "criado_em": "2026-12-02T16:08:44.659Z"
+      "criado_em": "2026-12-02T16:08:44.659Z",
+      "publicado_em": "2026-12-04T12:06:00.209Z",
+      "link": "https://tiktok.com/@podeissoedu/video/7715418287198326022"
     },
     {
       "id": "instagram-comportamento-apertar-coisa-fofa",
@@ -3841,9 +3845,11 @@
       "arquivo": "apertar-coisa-fofa.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/apertar-coisa-fofa.mp4",
       "post_id": "6b10428d5b9407ddf09543c3",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-04T15:00:00.000Z",
-      "criado_em": "2026-12-02T16:08:45.396Z"
+      "criado_em": "2026-12-02T16:08:45.396Z",
+      "publicado_em": "2026-12-04T15:06:16.148Z",
+      "link": "https://tiktok.com/@pqagenteeassim/video/7715465178531319060"
     },
     {
       "id": "tiktok-consumidor-golpe-do-entregador",
@@ -3855,9 +3861,11 @@
       "arquivo": "golpe-do-entregador.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/golpe-do-entregador.mp4",
       "post_id": "6b10428e2d7a230724db3319",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-04T15:00:00.000Z",
-      "criado_em": "2026-12-02T16:08:46.298Z"
+      "criado_em": "2026-12-02T16:08:46.298Z",
+      "publicado_em": "2026-12-04T15:06:46.623Z",
+      "link": "https://tiktok.com/@podeissoedu/video/7715465051062619410"
     },
     {
       "id": "instagram-comportamento-medo-de-atender-ligacao",
