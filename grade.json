@@ -3917,9 +3917,11 @@
       "arquivo": "medo-de-atender-ligacao.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/medo-de-atender-ligacao.mp4",
       "post_id": "6b116bbca4f6933b6cbb7cb0",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-04T20:00:00.000Z",
-      "criado_em": "2026-12-03T13:16:44.218Z"
+      "criado_em": "2026-12-03T13:16:44.218Z",
+      "publicado_em": "2026-12-04T20:03:54.777Z",
+      "link": "https://tiktok.com/@pqagenteeassim/video/7715541822541466900"
     },
     {
       "id": "tiktok-consumidor-vicio-oculto-prazo",
@@ -3931,9 +3933,11 @@
       "arquivo": "vicio-oculto-prazo.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/vicio-oculto-prazo.mp4",
       "post_id": "6b116bbca4f6933b6cbb7cfb",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-04T20:00:00.000Z",
-      "criado_em": "2026-12-03T13:16:44.961Z"
+      "criado_em": "2026-12-03T13:16:44.961Z",
+      "publicado_em": "2026-12-04T20:03:58.813Z",
+      "link": "https://tiktok.com/@podeissoedu/video/7715541766660689158"
     },
     {
       "id": "instagram-comportamento-escrever-acalma",
