@@ -4069,8 +4069,10 @@
       "arquivo": "conta-bloqueada-sem-explicacao.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/conta-bloqueada-sem-explicacao.mp4",
       "container_id": "17926524960306369",
-      "status": "preparando",
-      "criado_em": "2026-12-05T20:00:13.964Z"
+      "status": "sent",
+      "criado_em": "2026-12-05T20:00:13.964Z",
+      "post_id": "18118061078158783",
+      "publicado_em": "2026-12-05T20:01:45.792Z"
     },
     {
       "id": "tiktok-comportamento-dezembro-passa-rapido",
