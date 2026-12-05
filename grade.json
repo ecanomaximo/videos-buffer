@@ -4053,8 +4053,10 @@
       "arquivo": "dezembro-passa-rapido.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/dezembro-passa-rapido.mp4",
       "container_id": "18119961751946558",
-      "status": "preparando",
-      "criado_em": "2026-12-05T19:12:42.034Z"
+      "status": "sent",
+      "criado_em": "2026-12-05T19:12:42.034Z",
+      "post_id": "17999568174052992",
+      "publicado_em": "2026-12-05T20:00:08.599Z"
     },
     {
       "id": "instagram-consumidor-conta-bloqueada-sem-explicacao",
