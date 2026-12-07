@@ -4125,8 +4125,10 @@
       "arquivo": "dormir-no-onibus.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/dormir-no-onibus.mp4",
       "container_id": "18120647755946558",
-      "status": "preparando",
-      "criado_em": "2026-12-07T22:53:53.223Z"
+      "status": "sent",
+      "criado_em": "2026-12-07T22:53:53.223Z",
+      "post_id": "17955044796346357",
+      "publicado_em": "2026-12-07T22:54:45.378Z"
     },
     {
       "id": "instagram-consumidor-balanca-pesou-a-bandeja",
