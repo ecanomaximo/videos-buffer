@@ -4145,9 +4145,11 @@
       "arquivo": "dormir-no-onibus.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/dormir-no-onibus.mp4",
       "post_id": "6b15a15c53f3e69d92d74c21",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-07T21:00:00.000Z",
-      "criado_em": "2026-12-06T17:54:37.082Z"
+      "criado_em": "2026-12-06T17:54:37.082Z",
+      "publicado_em": "2026-12-07T21:04:27.257Z",
+      "link": "https://tiktok.com/@pqagenteeassim/video/7716670535916080392"
     },
     {
       "id": "tiktok-consumidor-balanca-pesou-a-bandeja",
@@ -4159,9 +4161,11 @@
       "arquivo": "balanca-pesou-a-bandeja.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/balanca-pesou-a-bandeja.mp4",
       "post_id": "6b15a15d0b3f568c37c6a72d",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-07T21:00:00.000Z",
-      "criado_em": "2026-12-06T17:54:37.670Z"
+      "criado_em": "2026-12-06T17:54:37.670Z",
+      "publicado_em": "2026-12-07T21:03:42.981Z",
+      "link": "https://tiktok.com/@podeissoedu/video/7716670483072126215"
     },
     {
       "id": "instagram-comportamento-feed-na-hora-de-dormir",
@@ -4239,7 +4243,11 @@
       "quando": "2026-12-09T18:00:00-03:00",
       "legenda": "Fica bravo quando está com fome? Isso tem nome, hangry, e tem estudo mostrando a ligação.\n\nEm 2022, Viren Swami e colegas (revista PLOS ONE) acompanharam 64 adultos da Europa Central por 21 dias. Cinco vezes por dia eles diziam quanta fome sentiam e como estava o humor.\n\nQuanto mais fome, mais raiva, mais irritação e menos prazer.\n\nAtenção: é uma associação. O estudo não prova que a fome causa a raiva, e as medidas foram respostas das próprias pessoas.\n\nMarca aqui quem fica bravo quando está com fome.\n\n#curiosidades #fome #seucorpofazisso",
       "arquivo": "fome-vira-irritacao.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/fome-vira-irritacao.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/fome-vira-irritacao.mp4",
+      "post_id": "6b1738fc42e81a2a58644949",
+      "status": "scheduled",
+      "agendado_para": "2026-12-09T21:00:00.000Z",
+      "criado_em": "2026-12-07T22:53:48.584Z"
     },
     {
       "id": "tiktok-consumidor-reduflacao-pacote-menor",
@@ -4249,7 +4257,11 @@
       "quando": "2026-12-09T18:00:00-03:00",
       "legenda": "O pacote encolheu e o preço continuou igual? Diminuir pode, mas a embalagem tem que avisar.\n\nIsso se chama reduflação. A Portaria MJSP 392/2021 obriga o fabricante a informar na embalagem a quantidade antes, a quantidade depois e quanto diminuiu, em número e em porcentagem, por pelo menos seis meses.\n\nComo conferir:\n1. Olhe a frente da embalagem quando o pacote parecer menor.\n2. Compare o preço por quilo na etiqueta da prateleira.\n3. Sem aviso? Fotografe e reclame no Procon ou no consumidor.gov.br.\n\nA regra não proíbe diminuir o produto. Ela exige que o aviso seja claro.\n\nManda pra quem faz as compras da casa.\n\n#reduflacao #direitodoconsumidor #supermercado",
       "arquivo": "reduflacao-pacote-menor.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/reduflacao-pacote-menor.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/reduflacao-pacote-menor.mp4",
+      "post_id": "6b1738fddec145c65b1119df",
+      "status": "scheduled",
+      "agendado_para": "2026-12-09T21:00:00.000Z",
+      "criado_em": "2026-12-07T22:53:49.381Z"
     },
     {
       "id": "instagram-comportamento-levantar-rapido-vista-preta",
