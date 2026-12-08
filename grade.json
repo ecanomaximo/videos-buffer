@@ -4205,8 +4205,10 @@
       "arquivo": "falso-desconto-ipva.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/falso-desconto-ipva.mp4",
       "container_id": "17927083755306369",
-      "status": "preparando",
-      "criado_em": "2026-12-08T21:00:15.441Z"
+      "status": "sent",
+      "criado_em": "2026-12-08T21:00:15.441Z",
+      "post_id": "18344767780277094",
+      "publicado_em": "2026-12-08T21:02:09.053Z"
     },
     {
       "id": "tiktok-comportamento-feed-na-hora-de-dormir",
