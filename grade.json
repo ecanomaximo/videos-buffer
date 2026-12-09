@@ -4253,8 +4253,10 @@
       "arquivo": "fome-vira-irritacao.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/fome-vira-irritacao.mp4",
       "container_id": "18121252183946558",
-      "status": "preparando",
-      "criado_em": "2026-12-09T21:04:08.739Z"
+      "status": "sent",
+      "criado_em": "2026-12-09T21:04:08.739Z",
+      "post_id": "18045562412842387",
+      "publicado_em": "2026-12-09T21:05:00.991Z"
     },
     {
       "id": "instagram-consumidor-reduflacao-pacote-menor",
