@@ -4269,8 +4269,10 @@
       "arquivo": "reduflacao-pacote-menor.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/reduflacao-pacote-menor.mp4",
       "container_id": "17927263266306369",
-      "status": "preparando",
-      "criado_em": "2026-12-09T21:05:06.829Z"
+      "status": "sent",
+      "criado_em": "2026-12-09T21:05:06.829Z",
+      "post_id": "18124609283088864",
+      "publicado_em": "2026-12-09T21:06:18.828Z"
     },
     {
       "id": "tiktok-comportamento-fome-vira-irritacao",
