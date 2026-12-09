@@ -4273,9 +4273,11 @@
       "arquivo": "fome-vira-irritacao.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/fome-vira-irritacao.mp4",
       "post_id": "6b1738fc42e81a2a58644949",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-09T21:00:00.000Z",
-      "criado_em": "2026-12-07T22:53:48.584Z"
+      "criado_em": "2026-12-07T22:53:48.584Z",
+      "publicado_em": "2026-12-09T21:03:44.992Z",
+      "link": "https://tiktok.com/@pqagenteeassim/video/7717412697159060737"
     },
     {
       "id": "tiktok-consumidor-reduflacao-pacote-menor",
@@ -4287,7 +4289,7 @@
       "arquivo": "reduflacao-pacote-menor.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/reduflacao-pacote-menor.mp4",
       "post_id": "6b1738fddec145c65b1119df",
-      "status": "scheduled",
+      "status": "sending",
       "agendado_para": "2026-12-09T21:00:00.000Z",
       "criado_em": "2026-12-07T22:53:49.381Z"
     },
@@ -4367,7 +4369,11 @@
       "quando": "2026-12-11T18:00:00-03:00",
       "legenda": "Dorme no sofá e perde o sono quando vai pra cama? A cama pode ter virado lugar de ficar acordado.\n\nUma explicação comum é que a cama fica associada a ficar acordado: celular, série, preocupação. Aí, deitar vira sinal de alerta. No seu caso, isso é hipótese.\n\nEm 1972, o psicólogo Richard Bootzin propôs o controle de estímulos, usado até hoje no tratamento da insônia: cama só pra dormir e, sem sono, levantar e voltar quando o sono vier.\n\nInsônia que não passa é assunto pra médico. Este vídeo não é diagnóstico.\n\nVocê é time sofá ou time cama?\n\n#sono #insonia #seucorpofazisso",
       "arquivo": "dorme-no-sofa-acorda-na-cama.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/dorme-no-sofa-acorda-na-cama.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/dorme-no-sofa-acorda-na-cama.mp4",
+      "post_id": "6b19c2430fc1e806a479f506",
+      "status": "scheduled",
+      "agendado_para": "2026-12-11T21:00:00.000Z",
+      "criado_em": "2026-12-09T21:04:03.501Z"
     },
     {
       "id": "tiktok-consumidor-valores-a-receber-golpe-link",
@@ -4377,7 +4383,11 @@
       "quando": "2026-12-11T18:00:00-03:00",
       "legenda": "Mensagem de dinheiro esquecido no Banco Central com link é golpe. A consulta é só no site oficial e é de graça.\n\nO sistema Valores a Receber existe, mas o Banco Central não manda link, e-mail nem mensagem de WhatsApp sobre ele, e não cobra taxa para liberar dinheiro.\n\nNo golpe, o site falso pede CPF, dados e chave Pix, e às vezes cobra uma taxa.\n\nComo se proteger:\n1. Consulte só no site do Banco Central, digitando o endereço você mesmo.\n2. Não pague nenhuma taxa.\n3. Caiu? Avise seu banco e registre boletim de ocorrência.\n\nManda pra aquela pessoa da família que clica em tudo.\n\n#golpe #bancocentral #pix",
       "arquivo": "valores-a-receber-golpe-link.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/valores-a-receber-golpe-link.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/valores-a-receber-golpe-link.mp4",
+      "post_id": "6b19c2440fc1e806a479f509",
+      "status": "scheduled",
+      "agendado_para": "2026-12-11T21:00:00.000Z",
+      "criado_em": "2026-12-09T21:04:04.672Z"
     },
     {
       "id": "instagram-comportamento-abaixar-o-som-pra-achar-a-rua",
