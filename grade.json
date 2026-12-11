@@ -4337,9 +4337,11 @@
       "arquivo": "levantar-rapido-vista-preta.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/levantar-rapido-vista-preta.mp4",
       "post_id": "6b18824fcd1ae0604e4ffeb7",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-10T21:00:00.000Z",
-      "criado_em": "2026-12-08T22:18:56.045Z"
+      "criado_em": "2026-12-08T22:18:56.045Z",
+      "publicado_em": "2026-12-10T21:03:37.119Z",
+      "link": "https://www.tiktok.com/@pqagenteeassim/video/7717783642658917633?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
     },
     {
       "id": "tiktok-consumidor-servico-nao-pedido-celular",
@@ -4351,9 +4353,11 @@
       "arquivo": "servico-nao-pedido-celular.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/servico-nao-pedido-celular.mp4",
       "post_id": "6b188250368c47974a14bfe4",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-10T21:00:00.000Z",
-      "criado_em": "2026-12-08T22:18:56.678Z"
+      "criado_em": "2026-12-08T22:18:56.678Z",
+      "publicado_em": "2026-12-10T21:04:01.658Z",
+      "link": "https://www.tiktok.com/@podeissoedu/video/7717783760602713364?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
     },
     {
       "id": "instagram-comportamento-dorme-no-sofa-acorda-na-cama",
@@ -4431,7 +4435,11 @@
       "quando": "2026-12-12T18:00:00-03:00",
       "legenda": "Você abaixa o som do carro pra achar a rua? A atenção tem limite, e a explicação começa aí.\n\nA atenção é limitada. Pela teoria da carga, resumida por Nilli Lavie em 2005 (revista Trends in Cognitive Sciences), quando a tarefa fica difícil ela ocupa quase toda a nossa capacidade.\n\nAbaixar o som pra procurar a rua seria um jeito de liberar atenção. Pra esse gesto específico, isso é hipótese, não resultado de um estudo.\n\nConta aqui se você também abaixa o som pra estacionar.\n\n#curiosidades #cerebro #seucorpofazisso",
       "arquivo": "abaixar-o-som-pra-achar-a-rua.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/abaixar-o-som-pra-achar-a-rua.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/abaixar-o-som-pra-achar-a-rua.mp4",
+      "post_id": "6b1b6e91898034b45232149e",
+      "status": "scheduled",
+      "agendado_para": "2026-12-12T21:00:00.000Z",
+      "criado_em": "2026-12-11T03:31:29.625Z"
     },
     {
       "id": "tiktok-consumidor-cartao-sem-pedir",
@@ -4441,7 +4449,11 @@
       "quando": "2026-12-12T18:00:00-03:00",
       "legenda": "Chegou um cartão de crédito que você não pediu? Não desbloqueie. O STJ chama isso de prática abusiva.\n\nA Súmula 532 do STJ diz que enviar cartão de crédito sem pedido prévio e expresso do consumidor é prática abusiva, ato ilícito indenizável e sujeito a multa administrativa. A base é o art. 39, III, do Código de Defesa do Consumidor.\n\nO que fazer:\n1. Não desbloqueie.\n2. Ligue no banco, peça o cancelamento e anote o protocolo.\n3. Apareceu anuidade? Conteste. Sem solução, Procon.\n4. Corte o cartão antes de jogar fora.\n\nIndenização depende de cada caso. A regra geral é essa.\n\nSalva pra quando chegar um cartão estranho aí.\n\n#direitodoconsumidor #cartaodecredito #stj",
       "arquivo": "cartao-sem-pedir.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/cartao-sem-pedir.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/cartao-sem-pedir.mp4",
+      "post_id": "6b1b6e92898034b45232149f",
+      "status": "scheduled",
+      "agendado_para": "2026-12-12T21:00:00.000Z",
+      "criado_em": "2026-12-11T03:31:30.275Z"
     },
     {
       "id": "instagram-comportamento-vergonha-alheia",
