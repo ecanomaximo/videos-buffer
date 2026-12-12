@@ -4405,9 +4405,11 @@
       "arquivo": "dorme-no-sofa-acorda-na-cama.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/dorme-no-sofa-acorda-na-cama.mp4",
       "post_id": "6b19c2430fc1e806a479f506",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-11T21:00:00.000Z",
-      "criado_em": "2026-12-09T21:04:03.501Z"
+      "criado_em": "2026-12-09T21:04:03.501Z",
+      "publicado_em": "2026-12-11T21:03:43.647Z",
+      "link": "https://tiktok.com/@pqagenteeassim/video/7718154822888787221"
     },
     {
       "id": "tiktok-consumidor-valores-a-receber-golpe-link",
@@ -4419,9 +4421,11 @@
       "arquivo": "valores-a-receber-golpe-link.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/valores-a-receber-golpe-link.mp4",
       "post_id": "6b19c2440fc1e806a479f509",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-11T21:00:00.000Z",
-      "criado_em": "2026-12-09T21:04:04.672Z"
+      "criado_em": "2026-12-09T21:04:04.672Z",
+      "publicado_em": "2026-12-11T21:03:23.904Z",
+      "link": "https://tiktok.com/@podeissoedu/video/7718154806623276294"
     },
     {
       "id": "instagram-comportamento-abaixar-o-som-pra-achar-a-rua",
@@ -4499,7 +4503,11 @@
       "quando": "2026-12-13T18:00:00-03:00",
       "legenda": "Sente vergonha quando outra pessoa paga mico? Seu cérebro sente junto, e isso tem ligação com empatia.\n\nEm 2011, Sören Krach e colegas (revista PLoS ONE) mostraram situações de mico a voluntários. As pessoas sentiam vergonha pelo outro mesmo quando quem pagava o mico nem percebia.\n\nNo exame de ressonância, acenderam áreas que também agem quando vemos alguém sentir dor: o córtex cingulado anterior e a ínsula anterior. Quem tinha mais empatia teve mais atividade nelas.\n\nIsso não quer dizer que a vergonha alheia dói igual dor física.\n\nEscolhe: você assiste o mico ou troca de canal?\n\n#curiosidades #empatia #seucorpofazisso",
       "arquivo": "vergonha-alheia.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/vergonha-alheia.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/vergonha-alheia.mp4",
+      "post_id": "6b1cc84b6424bceeb2f799d0",
+      "status": "scheduled",
+      "agendado_para": "2026-12-13T21:00:00.000Z",
+      "criado_em": "2026-12-12T04:06:35.686Z"
     },
     {
       "id": "tiktok-consumidor-carta-de-quitacao-anual",
@@ -4509,7 +4517,11 @@
       "quando": "2026-12-13T18:00:00-03:00",
       "legenda": "Pagou todas as contas do ano? A empresa tem que te mandar a carta de quitação, e ela substitui os comprovantes.\n\nA Lei 12.007/2009 obriga as empresas de serviços públicos e privados, como luz, água, telefone, escola e academia, a mandar a declaração anual de quitação de débitos.\n\nEla cobre janeiro a dezembro e vem junto com a fatura de maio do ano seguinte. Se havia conta em aberto, vem no mês seguinte à quitação de tudo.\n\nA declaração substitui os comprovantes mensais daquele ano. Se não vier, peça à empresa. Sem resposta, Procon.\n\nConta se sua empresa já te mandou.\n\n#direitodoconsumidor #contas #financaspessoais",
       "arquivo": "carta-de-quitacao-anual.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/carta-de-quitacao-anual.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/carta-de-quitacao-anual.mp4",
+      "post_id": "6b1cc84cf30f22d706a5d9c5",
+      "status": "scheduled",
+      "agendado_para": "2026-12-13T21:00:00.000Z",
+      "criado_em": "2026-12-12T04:06:36.478Z"
     }
   ]
 }
