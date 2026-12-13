@@ -4457,9 +4457,11 @@
       "arquivo": "abaixar-o-som-pra-achar-a-rua.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/abaixar-o-som-pra-achar-a-rua.mp4",
       "post_id": "6b1b6e91898034b45232149e",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-12T21:00:00.000Z",
-      "criado_em": "2026-12-11T03:31:29.625Z"
+      "criado_em": "2026-12-11T03:31:29.625Z",
+      "publicado_em": "2026-12-12T21:03:10.248Z",
+      "link": "https://tiktok.com/@pqagenteeassim/video/7718525674037808404"
     },
     {
       "id": "tiktok-consumidor-cartao-sem-pedir",
@@ -4471,9 +4473,11 @@
       "arquivo": "cartao-sem-pedir.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/cartao-sem-pedir.mp4",
       "post_id": "6b1b6e92898034b45232149f",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-12T21:00:00.000Z",
-      "criado_em": "2026-12-11T03:31:30.275Z"
+      "criado_em": "2026-12-11T03:31:30.275Z",
+      "publicado_em": "2026-12-12T21:03:19.205Z",
+      "link": "https://tiktok.com/@podeissoedu/video/7718525667259714822"
     },
     {
       "id": "instagram-comportamento-vergonha-alheia",
