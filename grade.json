@@ -4513,9 +4513,11 @@
       "arquivo": "vergonha-alheia.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/vergonha-alheia.mp4",
       "post_id": "6b1cc84b6424bceeb2f799d0",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-13T21:00:00.000Z",
-      "criado_em": "2026-12-12T04:06:35.686Z"
+      "criado_em": "2026-12-12T04:06:35.686Z",
+      "publicado_em": "2026-12-13T21:02:24.366Z",
+      "link": "https://tiktok.com/@pqagenteeassim/video/7718896732620295445"
     },
     {
       "id": "tiktok-consumidor-carta-de-quitacao-anual",
@@ -4527,9 +4529,11 @@
       "arquivo": "carta-de-quitacao-anual.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/carta-de-quitacao-anual.mp4",
       "post_id": "6b1cc84cf30f22d706a5d9c5",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-13T21:00:00.000Z",
-      "criado_em": "2026-12-12T04:06:36.478Z"
+      "criado_em": "2026-12-12T04:06:36.478Z",
+      "publicado_em": "2026-12-13T21:02:40.410Z",
+      "link": "https://tiktok.com/@podeissoedu/video/7718896734809656594"
     }
   ]
 }
