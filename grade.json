@@ -4685,8 +4685,10 @@
       "arquivo": "chegou-caixa-sem-pedir.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/chegou-caixa-sem-pedir.mp4",
       "container_id": "17931152658306369",
-      "status": "preparando",
-      "criado_em": "2026-12-30T17:22:16.654Z"
+      "status": "sent",
+      "criado_em": "2026-12-30T17:22:16.654Z",
+      "post_id": "18135957019836925",
+      "publicado_em": "2026-12-30T17:23:07.641Z"
     },
     {
       "id": "tiktok-comportamento-olho-tremendo-sozinho",
