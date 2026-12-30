@@ -4625,8 +4625,10 @@
       "arquivo": "oficina-peca-usada.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/oficina-peca-usada.mp4",
       "container_id": "17931151461306369",
-      "status": "preparando",
-      "criado_em": "2026-12-30T17:13:15.041Z"
+      "status": "sent",
+      "criado_em": "2026-12-30T17:13:15.041Z",
+      "post_id": "18126253654955300",
+      "publicado_em": "2026-12-30T17:13:45.353Z"
     },
     {
       "id": "tiktok-comportamento-choque-no-cotovelo",
