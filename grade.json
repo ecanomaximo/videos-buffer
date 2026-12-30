@@ -4581,9 +4581,11 @@
       "arquivo": "perna-que-nao-para.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/perna-que-nao-para.mp4",
       "post_id": "6b35394f0ddb17bb3ef7475c",
-      "status": "sending",
+      "status": "sent",
       "agendado_para": "2026-12-30T17:03:11.100Z",
-      "criado_em": "2026-12-30T17:03:21.559Z"
+      "criado_em": "2026-12-30T17:03:21.559Z",
+      "publicado_em": "2026-12-30T17:05:07.250Z",
+      "link": "https://tiktok.com/@pqagenteeassim/video/7725143838142057749"
     },
     {
       "id": "tiktok-consumidor-alarme-antifurto-apitou",
@@ -4595,9 +4597,11 @@
       "arquivo": "alarme-antifurto-apitou.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/alarme-antifurto-apitou.mp4",
       "post_id": "6b35395a066df54c829a62bc",
-      "status": "sending",
+      "status": "sent",
       "agendado_para": "2026-12-30T17:03:22.788Z",
-      "criado_em": "2026-12-30T17:03:33.377Z"
+      "criado_em": "2026-12-30T17:03:33.377Z",
+      "publicado_em": "2026-12-30T17:05:03.471Z",
+      "link": "https://tiktok.com/@podeissoedu/video/7725143903137074433"
     },
     {
       "id": "instagram-comportamento-choque-no-cotovelo",
@@ -4641,9 +4645,11 @@
       "arquivo": "choque-no-cotovelo.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/choque-no-cotovelo.mp4",
       "post_id": "6b353965bb0f54f22d66d776",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-30T17:13:00.000Z",
-      "criado_em": "2026-12-30T17:03:34.096Z"
+      "criado_em": "2026-12-30T17:03:34.096Z",
+      "publicado_em": "2026-12-30T17:19:49.290Z",
+      "link": "https://tiktok.com/@pqagenteeassim/video/7725147622326996230"
     },
     {
       "id": "tiktok-consumidor-oficina-peca-usada",
@@ -4655,9 +4661,11 @@
       "arquivo": "oficina-peca-usada.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/oficina-peca-usada.mp4",
       "post_id": "6b353966efeef029ca27b975",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-30T17:13:00.000Z",
-      "criado_em": "2026-12-30T17:03:35.029Z"
+      "criado_em": "2026-12-30T17:03:35.029Z",
+      "publicado_em": "2026-12-30T17:19:55.439Z",
+      "link": "https://tiktok.com/@podeissoedu/video/7725147636151455028"
     },
     {
       "id": "instagram-comportamento-olho-tremendo-sozinho",
@@ -4701,9 +4709,11 @@
       "arquivo": "olho-tremendo-sozinho.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/olho-tremendo-sozinho.mp4",
       "post_id": "6b3539670ddb17bb3ef7566d",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-30T17:22:00.000Z",
-      "criado_em": "2026-12-30T17:03:36.112Z"
+      "criado_em": "2026-12-30T17:03:36.112Z",
+      "publicado_em": "2026-12-30T17:23:46.316Z",
+      "link": "https://tiktok.com/@pqagenteeassim/video/7725148610727398676"
     },
     {
       "id": "tiktok-consumidor-chegou-caixa-sem-pedir",
@@ -4715,9 +4725,11 @@
       "arquivo": "chegou-caixa-sem-pedir.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/chegou-caixa-sem-pedir.mp4",
       "post_id": "6b3539691ce30ac4b70106c3",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-30T17:22:00.000Z",
-      "criado_em": "2026-12-30T17:03:37.589Z"
+      "criado_em": "2026-12-30T17:03:37.589Z",
+      "publicado_em": "2026-12-30T17:23:46.871Z",
+      "link": "https://tiktok.com/@podeissoedu/video/7725148641312247060"
     },
     {
       "id": "instagram-comportamento-segunda-eu-comeco",
@@ -4987,7 +4999,11 @@
       "quando": "2026-12-30T20:31:00-03:00",
       "legenda": "Você está morrendo de sono e mesmo assim abre mais um vídeo. Isso tem apelido.\n\nChamam de vingança da hora de dormir: o dia foi dos outros, então a noite vira o único tempo seu. Você troca sono por liberdade e paga de manhã.\n\nPesquisadores da Holanda estudaram isso em 2014 com o nome de procrastinação do sono: ir dormir mais tarde que o planejado sem nada te impedindo.\n\nO que ajuda é ter um pedaço do dia que seja seu e deixar o celular carregando longe da cama.\n\nConta: que horas você largou o celular ontem?\n\n#sono #comportamento #celular",
       "arquivo": "so-mais-um-video.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/so-mais-um-video.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/so-mais-um-video.mp4",
+      "post_id": "6b354c15066df54c82a477b9",
+      "status": "scheduled",
+      "agendado_para": "2026-12-30T23:31:00.000Z",
+      "criado_em": "2026-12-30T18:23:18.171Z"
     },
     {
       "id": "tiktok-consumidor-troquei-o-tamanho-e-cobraram",
@@ -4997,7 +5013,11 @@
       "quando": "2026-12-30T20:31:00-03:00",
       "legenda": "Foi trocar o tamanho do presente e o preço subiu? Vale o valor da nota.\n\nA orientação do Procon-SP é clara: mesmo produto, mesma marca, mudando só tamanho ou cor, a loja não cobra diferença. E o cliente também não pede abatimento se baixou.\n\nTrocar por gosto ou tamanho não é obrigação legal quando não há defeito. Mas a loja que promete troca tem que cumprir o que prometeu.\n\nPergunta o prazo, guarda a nota e deixa a etiqueta no lugar.\n\nManda pra quem ganhou roupa apertada no Natal.\n\n#trocadepresente #natal #direitodoconsumidor",
       "arquivo": "troquei-o-tamanho-e-cobraram.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/troquei-o-tamanho-e-cobraram.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/troquei-o-tamanho-e-cobraram.mp4",
+      "post_id": "6b354c162d966fc1e3c1c975",
+      "status": "scheduled",
+      "agendado_para": "2026-12-30T23:31:00.000Z",
+      "criado_em": "2026-12-30T18:23:18.888Z"
     },
     {
       "id": "instagram-comportamento-mosquito-so-pica-voce",
@@ -5027,7 +5047,11 @@
       "quando": "2026-12-31T09:00:00-03:00",
       "legenda": "Todo mundo na varanda e o mosquito só pica você. Não é sangue doce, é cheiro.\n\nEm 2022, pesquisadores da Universidade Rockefeller compararam o cheiro da pele de várias pessoas. As preferidas do mosquito soltavam mais ácidos carboxílicos, uma gordura natural da pele.\n\nE isso quase não mudou com o tempo: quem era ímã continuou sendo ímã. O estudo mostra ligação, não prova que esses ácidos sejam a causa única.\n\nO que ajuda: repelente, ventilador ligado e nenhuma água parada por perto.\n\nConta: quem é o ímã de mosquito da sua casa?\n\n#mosquito #verao #curiosidades",
       "arquivo": "mosquito-so-pica-voce.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/mosquito-so-pica-voce.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/mosquito-so-pica-voce.mp4",
+      "post_id": "6b354c17efeef029ca3117d7",
+      "status": "scheduled",
+      "agendado_para": "2026-12-31T12:00:00.000Z",
+      "criado_em": "2026-12-30T18:23:19.714Z"
     },
     {
       "id": "tiktok-consumidor-boleto-vence-no-feriado",
@@ -5037,7 +5061,11 @@
       "quando": "2026-12-31T09:00:00-03:00",
       "legenda": "Boleto que vence no feriado pode ser pago no próximo dia útil, sem juros por causa disso.\n\nA Lei 7.089, de 1983, proíbe banco de cobrar juros de mora de título que vence em sábado, domingo ou feriado, se for pago no primeiro dia útil seguinte. A Febraban orienta o mesmo pra conta de consumo.\n\nEm 2027, dia 1º de janeiro cai na sexta. O próximo dia útil é segunda, dia 4.\n\nCuidado com imposto: guia de tributo costuma ter que ser paga antes do feriado. Confere a data na própria guia.\n\nManda pra quem tem conta vencendo dia primeiro.\n\n#boleto #contas #direitodoconsumidor",
       "arquivo": "boleto-vence-no-feriado.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/boleto-vence-no-feriado.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/boleto-vence-no-feriado.mp4",
+      "post_id": "6b354c186fcef7f14c1bb420",
+      "status": "scheduled",
+      "agendado_para": "2026-12-31T12:00:00.000Z",
+      "criado_em": "2026-12-30T18:23:20.650Z"
     },
     {
       "id": "instagram-comportamento-vontade-de-morder-bebe",
@@ -5067,7 +5095,11 @@
       "quando": "2026-12-31T12:00:00-03:00",
       "legenda": "Ver uma coisa fofa e querer apertar, morder, esmagar. Tem nome: agressão fofa.\n\nPesquisadoras de Yale descreveram isso em 2015. É vontade de apertar sem nenhuma intenção de machucar, e aparece mais em quem se sente dominado pela fofura.\n\nEm 2018, outro estudo mediu o cérebro de 54 pessoas. Quem sentia mais agressão fofa tinha uma resposta de recompensa mais forte.\n\nA ideia delas é que a cara de brava funciona como freio, pra emoção voltar ao normal.\n\nConta: o que você tem vontade de apertar?\n\n#bebe #fofura #curiosidades",
       "arquivo": "vontade-de-morder-bebe.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/vontade-de-morder-bebe.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/vontade-de-morder-bebe.mp4",
+      "post_id": "6b354c196fcef7f14c1bb424",
+      "status": "scheduled",
+      "agendado_para": "2026-12-31T15:00:00.000Z",
+      "criado_em": "2026-12-30T18:23:21.643Z"
     },
     {
       "id": "tiktok-consumidor-geladeira-quebrou-no-calor",
@@ -5077,7 +5109,11 @@
       "quando": "2026-12-31T12:00:00-03:00",
       "legenda": "Geladeira nova com defeito não precisa esperar 30 dias de conserto. Produto essencial é exceção.\n\nO prazo de 30 dias está no artigo 18 do Código de Defesa do Consumidor. Mas o parágrafo 3º abre exceção pro produto essencial: dá pra pedir a solução na hora.\n\nA lei não traz uma lista do que é essencial. Idec e Procons costumam incluir geladeira e fogão.\n\nVocê escolhe: outro produto igual, o dinheiro de volta ou abatimento no preço. Pede por escrito e guarda o protocolo.\n\nSalva antes de comprar geladeira nova.\n\n#geladeira #direitodoconsumidor #eletrodomesticos",
       "arquivo": "geladeira-quebrou-no-calor.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/geladeira-quebrou-no-calor.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/geladeira-quebrou-no-calor.mp4",
+      "post_id": "6b354c1a066df54c82a47b83",
+      "status": "scheduled",
+      "agendado_para": "2026-12-31T15:00:00.000Z",
+      "criado_em": "2026-12-30T18:23:22.420Z"
     },
     {
       "id": "instagram-comportamento-fome-virou-briga",
