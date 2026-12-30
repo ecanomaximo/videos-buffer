@@ -4861,8 +4861,10 @@
       "arquivo": "susto-com-fogos.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/susto-com-fogos.mp4",
       "container_id": "18125926150946558",
-      "status": "preparando",
-      "criado_em": "2026-12-30T20:17:11.942Z"
+      "status": "sent",
+      "criado_em": "2026-12-30T20:17:11.942Z",
+      "post_id": "17884170816564096",
+      "publicado_em": "2026-12-30T20:27:09.946Z"
     },
     {
       "id": "instagram-consumidor-bicho-na-comida",
