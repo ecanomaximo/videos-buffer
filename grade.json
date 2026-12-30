@@ -4773,9 +4773,11 @@
       "arquivo": "segunda-eu-comeco.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/segunda-eu-comeco.mp4",
       "post_id": "6b35396a6fcef7f14c122d55",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-30T20:05:00.000Z",
-      "criado_em": "2026-12-30T17:03:38.947Z"
+      "criado_em": "2026-12-30T17:03:38.947Z",
+      "publicado_em": "2026-12-30T20:09:02.680Z",
+      "link": "https://tiktok.com/@pqagenteeassim/video/7725191432465681685"
     },
     {
       "id": "tiktok-consumidor-promocao-nao-troca",
@@ -4787,9 +4789,11 @@
       "arquivo": "promocao-nao-troca.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/promocao-nao-troca.mp4",
       "post_id": "6b35396b1ce30ac4b70107bc",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-30T20:05:00.000Z",
-      "criado_em": "2026-12-30T17:03:39.634Z"
+      "criado_em": "2026-12-30T17:03:39.634Z",
+      "publicado_em": "2026-12-30T20:10:01.858Z",
+      "link": "https://tiktok.com/@podeissoedu/video/7725191440757755142"
     },
     {
       "id": "instagram-comportamento-o-ano-passou-voando",
@@ -4833,9 +4837,11 @@
       "arquivo": "o-ano-passou-voando.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/o-ano-passou-voando.mp4",
       "post_id": "6b35396cbb0f54f22d66d954",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-30T20:16:00.000Z",
-      "criado_em": "2026-12-30T17:03:40.311Z"
+      "criado_em": "2026-12-30T17:03:40.311Z",
+      "publicado_em": "2026-12-30T20:17:46.986Z",
+      "link": "https://tiktok.com/@pqagenteeassim/video/7725193459828755732"
     },
     {
       "id": "tiktok-consumidor-lista-de-material-abusiva",
@@ -4847,9 +4853,11 @@
       "arquivo": "lista-de-material-abusiva.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/lista-de-material-abusiva.mp4",
       "post_id": "6b35396defeef029ca27bb4b",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-30T20:16:00.000Z",
-      "criado_em": "2026-12-30T17:03:41.187Z"
+      "criado_em": "2026-12-30T17:03:41.187Z",
+      "publicado_em": "2026-12-30T20:17:47.892Z",
+      "link": "https://tiktok.com/@podeissoedu/video/7725193469278309638"
     },
     {
       "id": "instagram-comportamento-susto-com-fogos",
@@ -4893,9 +4901,11 @@
       "arquivo": "susto-com-fogos.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/susto-com-fogos.mp4",
       "post_id": "6b35396e6fcef7f14c122e51",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-30T20:27:00.000Z",
-      "criado_em": "2026-12-30T17:03:42.451Z"
+      "criado_em": "2026-12-30T17:03:42.451Z",
+      "publicado_em": "2026-12-30T20:28:45.243Z",
+      "link": "https://tiktok.com/@pqagenteeassim/video/7725196298609167637"
     },
     {
       "id": "tiktok-consumidor-bicho-na-comida",
@@ -4907,9 +4917,11 @@
       "arquivo": "bicho-na-comida.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/bicho-na-comida.mp4",
       "post_id": "6b35396e2d966fc1e3b83a81",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-30T20:27:00.000Z",
-      "criado_em": "2026-12-30T17:03:43.095Z"
+      "criado_em": "2026-12-30T17:03:43.095Z",
+      "publicado_em": "2026-12-30T20:28:45.425Z",
+      "link": "https://tiktok.com/@podeissoedu/video/7725196294192467201"
     },
     {
       "id": "instagram-comportamento-ressaca-de-ano-novo",
@@ -5179,7 +5191,11 @@
       "quando": "2026-12-31T17:00:00-03:00",
       "legenda": "Você não está de mau humor. Talvez só não tenha almoçado.\n\nEm inglês chamam de hangry, a mistura de fome com raiva. Em 2022, um estudo acompanhou 64 adultos por 21 dias. Quanto maior a fome no momento, maior a raiva e a irritação, e menor o prazer.\n\nÉ uma associação. O estudo não prova que a fome é a causa.\n\nNa dúvida, come alguma coisa antes daquela conversa séria.\n\nConta: quem vira bicho com fome aí na sua casa?\n\n#fome #humor #curiosidades",
       "arquivo": "fome-virou-briga.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/fome-virou-briga.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/fome-virou-briga.mp4",
+      "post_id": "6b3569991ce30ac4b719c700",
+      "status": "scheduled",
+      "agendado_para": "2026-12-31T20:00:00.000Z",
+      "criado_em": "2026-12-30T20:29:13.555Z"
     },
     {
       "id": "tiktok-consumidor-vo-viaja-de-graca",
@@ -5189,7 +5205,11 @@
       "quando": "2026-12-31T17:00:00-03:00",
       "legenda": "Idoso com renda de até dois salários mínimos pode viajar de ônibus entre estados sem pagar.\n\nÉ do Estatuto da Pessoa Idosa: duas vagas gratuitas por ônibus convencional interestadual, pra quem tem 60 anos ou mais e renda de até dois salários mínimos. Acabaram as duas? Desconto de pelo menos 50%.\n\nPede no guichê da empresa, com documento com foto e comprovante de renda. Quanto antes, melhor.\n\nSe negarem, a empresa tem que entregar a recusa por escrito. Com ela na mão, reclama na ANTT, telefone 166.\n\nManda pra sua vó. Ela vai adorar.\n\n#idoso #viagem #direitos",
       "arquivo": "vo-viaja-de-graca.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/vo-viaja-de-graca.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/vo-viaja-de-graca.mp4",
+      "post_id": "6b35699a066df54c82b281d4",
+      "status": "scheduled",
+      "agendado_para": "2026-12-31T20:00:00.000Z",
+      "criado_em": "2026-12-30T20:29:14.519Z"
     },
     {
       "id": "instagram-comportamento-ida-demora-mais-que-volta",
@@ -5219,7 +5239,11 @@
       "quando": "2027-01-01T09:00:00-03:00",
       "legenda": "Mesma estrada, mesmo tempo. Então por que a volta parece mais curta?\n\nPesquisadores holandeses testaram isso com ônibus, bicicleta e vídeo. A volta foi percebida como até 22% mais curta, com o mesmo tempo no relógio.\n\nA explicação deles é a expectativa. Na ida a gente é otimista demais e se frustra. Na volta já espera uma viagem longa, e ela surpreende.\n\nQuando avisaram antes que a viagem ia ser longa, o efeito sumiu.\n\nConta: qual viagem pareceu não acabar nunca?\n\n#viagem #ferias #curiosidades",
       "arquivo": "ida-demora-mais-que-volta.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/ida-demora-mais-que-volta.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/ida-demora-mais-que-volta.mp4",
+      "post_id": "6b35699bbb0f54f22d7ed71d",
+      "status": "scheduled",
+      "agendado_para": "2027-01-01T12:00:00.000Z",
+      "criado_em": "2026-12-30T20:29:15.263Z"
     },
     {
       "id": "tiktok-consumidor-posto-teste-da-gasolina",
@@ -5229,7 +5253,11 @@
       "quando": "2027-01-01T09:00:00-03:00",
       "legenda": "Desconfiou da gasolina? O posto é obrigado a fazer o teste na sua frente, de graça.\n\nÉ o teste da proveta. Metade gasolina, metade água com sal: a água puxa o etanol e a camada de baixo cresce. Pelo tamanho dela dá pra saber quanto etanol tem.\n\nO limite de etanol muda por decisão do governo, então pede pro funcionário mostrar a conta e compara com o percentual em vigor.\n\nSe o posto recusar, guarda a nota fiscal e denuncia na ANP, 0800 970 0267.\n\nSalva antes de pegar estrada nas férias.\n\n#gasolina #carro #estrada",
       "arquivo": "posto-teste-da-gasolina.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/posto-teste-da-gasolina.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/posto-teste-da-gasolina.mp4",
+      "post_id": "6b35699b897ea29066b301cc",
+      "status": "scheduled",
+      "agendado_para": "2027-01-01T12:00:00.000Z",
+      "criado_em": "2026-12-30T20:29:16.019Z"
     },
     {
       "id": "instagram-comportamento-dedinho-na-quina",
@@ -5259,7 +5287,11 @@
       "quando": "2027-01-01T12:00:00-03:00",
       "legenda": "O menor dedo do corpo, a maior dor da casa. Tem motivo.\n\nO pé vem com força e tudo bate num ponto minúsculo. O dedinho quase não tem gordura pra amortecer, então o choque chega direto na pele, no osso e nos nervos.\n\nA dor vem em duas ondas. A primeira corre por fibras rápidas e é a pontada. A segunda vem por fibras lentas e fica latejando.\n\nSe inchar muito, ficar roxo ou torto, procura atendimento, porque pode ter quebrado.\n\nConta: qual móvel já te atacou?\n\n#curiosidades #corpohumano #casa",
       "arquivo": "dedinho-na-quina.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/dedinho-na-quina.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/dedinho-na-quina.mp4",
+      "post_id": "6b35699c897ea29066b301e4",
+      "status": "scheduled",
+      "agendado_para": "2027-01-01T15:00:00.000Z",
+      "criado_em": "2026-12-30T20:29:16.854Z"
     },
     {
       "id": "tiktok-consumidor-mensalidade-subiu-demais",
@@ -5269,7 +5301,11 @@
       "quando": "2027-01-01T12:00:00-03:00",
       "legenda": "A escola pode aumentar a mensalidade, mas só uma vez por ano e com planilha de custos.\n\nA Lei 9.870, de 1999, não põe teto no reajuste. Ela exige que o aumento tenha base em custo e que o valor valha por 12 meses.\n\nO texto do contrato, o valor e o número de vagas por sala precisam ser divulgados pelo menos 45 dias antes do prazo final da matrícula.\n\nAchou alto? Pede a planilha por escrito, junta outros pais e tenta negociar. Sem resposta, Procon.\n\nManda no grupo dos pais antes da matrícula.\n\n#escola #mensalidade #direitodoconsumidor",
       "arquivo": "mensalidade-subiu-demais.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/mensalidade-subiu-demais.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/mensalidade-subiu-demais.mp4",
+      "post_id": "6b35699d066df54c82b28221",
+      "status": "scheduled",
+      "agendado_para": "2027-01-01T15:00:00.000Z",
+      "criado_em": "2026-12-30T20:29:17.833Z"
     },
     {
       "id": "instagram-comportamento-ideia-boa-no-banho",
