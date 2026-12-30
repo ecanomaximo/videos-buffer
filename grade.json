@@ -4757,8 +4757,10 @@
       "arquivo": "promocao-nao-troca.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/promocao-nao-troca.mp4",
       "container_id": "17931181998306369",
-      "status": "preparando",
-      "criado_em": "2026-12-30T20:05:17.186Z"
+      "status": "sent",
+      "criado_em": "2026-12-30T20:05:17.186Z",
+      "post_id": "18113088551340489",
+      "publicado_em": "2026-12-30T20:06:08.600Z"
     },
     {
       "id": "tiktok-comportamento-segunda-eu-comeco",
