@@ -4877,8 +4877,10 @@
       "arquivo": "bicho-na-comida.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/bicho-na-comida.mp4",
       "container_id": "17931186354306369",
-      "status": "preparando",
-      "criado_em": "2026-12-30T20:27:15.390Z"
+      "status": "sent",
+      "criado_em": "2026-12-30T20:27:15.390Z",
+      "post_id": "18360160963270100",
+      "publicado_em": "2026-12-30T20:28:51.671Z"
     },
     {
       "id": "tiktok-comportamento-susto-com-fogos",
