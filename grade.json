@@ -4801,8 +4801,10 @@
       "arquivo": "o-ano-passou-voando.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/o-ano-passou-voando.mp4",
       "container_id": "18125924578946558",
-      "status": "preparando",
-      "criado_em": "2026-12-30T20:06:14.727Z"
+      "status": "sent",
+      "criado_em": "2026-12-30T20:06:14.727Z",
+      "post_id": "18117357269461369",
+      "publicado_em": "2026-12-30T20:16:09.332Z"
     },
     {
       "id": "instagram-consumidor-lista-de-material-abusiva",
