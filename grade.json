@@ -4609,8 +4609,10 @@
       "arquivo": "choque-no-cotovelo.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/choque-no-cotovelo.mp4",
       "container_id": "18125897782946558",
-      "status": "preparando",
-      "criado_em": "2026-12-30T17:06:04.924Z"
+      "status": "sent",
+      "criado_em": "2026-12-30T17:06:04.924Z",
+      "post_id": "18136059100878591",
+      "publicado_em": "2026-12-30T17:13:09.673Z"
     },
     {
       "id": "instagram-consumidor-oficina-peca-usada",
