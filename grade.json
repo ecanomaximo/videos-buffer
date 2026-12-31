@@ -5141,8 +5141,10 @@
       "arquivo": "boleto-vence-no-feriado.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/boleto-vence-no-feriado.mp4",
       "container_id": "17931307734306369",
-      "status": "preparando",
-      "criado_em": "2026-12-31T12:00:17.086Z"
+      "status": "sent",
+      "criado_em": "2026-12-31T12:00:17.086Z",
+      "post_id": "18103121717673499",
+      "publicado_em": "2026-12-31T12:01:10.437Z"
     },
     {
       "id": "tiktok-comportamento-mosquito-so-pica-voce",
