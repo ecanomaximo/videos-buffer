@@ -5189,8 +5189,10 @@
       "arquivo": "vontade-de-morder-bebe.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/vontade-de-morder-bebe.mp4",
       "container_id": "18126089272946558",
-      "status": "preparando",
-      "criado_em": "2026-12-31T14:48:03.701Z"
+      "status": "sent",
+      "criado_em": "2026-12-31T14:48:03.701Z",
+      "post_id": "18004702830045344",
+      "publicado_em": "2026-12-31T15:00:07.603Z"
     },
     {
       "id": "instagram-consumidor-geladeira-quebrou-no-calor",
