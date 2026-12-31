@@ -5077,8 +5077,10 @@
       "arquivo": "troquei-o-tamanho-e-cobraram.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/troquei-o-tamanho-e-cobraram.mp4",
       "container_id": "17931211710306369",
-      "status": "preparando",
-      "criado_em": "2026-12-31T00:31:09.713Z"
+      "status": "sent",
+      "criado_em": "2026-12-31T00:31:09.713Z",
+      "post_id": "18086590799378452",
+      "publicado_em": "2026-12-31T00:34:40.882Z"
     },
     {
       "id": "tiktok-comportamento-so-mais-um-video",
