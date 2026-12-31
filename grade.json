@@ -5061,8 +5061,10 @@
       "arquivo": "so-mais-um-video.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/so-mais-um-video.mp4",
       "container_id": "18125947882946558",
-      "status": "preparando",
-      "criado_em": "2026-12-31T00:30:16.356Z"
+      "status": "sent",
+      "criado_em": "2026-12-31T00:30:16.356Z",
+      "post_id": "18123636802805024",
+      "publicado_em": "2026-12-31T00:31:05.400Z"
     },
     {
       "id": "instagram-consumidor-troquei-o-tamanho-e-cobraram",
