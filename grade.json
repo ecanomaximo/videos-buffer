@@ -5205,8 +5205,10 @@
       "arquivo": "geladeira-quebrou-no-calor.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/geladeira-quebrou-no-calor.mp4",
       "container_id": "17931350898306369",
-      "status": "preparando",
-      "criado_em": "2026-12-31T15:00:13.469Z"
+      "status": "sent",
+      "criado_em": "2026-12-31T15:00:13.469Z",
+      "post_id": "18119230453851937",
+      "publicado_em": "2026-12-31T15:01:26.181Z"
     },
     {
       "id": "tiktok-comportamento-vontade-de-morder-bebe",
