@@ -4949,8 +4949,10 @@
       "arquivo": "hotel-vendeu-meu-quarto.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/hotel-vendeu-meu-quarto.mp4",
       "container_id": "17931211416306369",
-      "status": "preparando",
-      "criado_em": "2026-12-31T00:26:49.705Z"
+      "status": "sent",
+      "criado_em": "2026-12-31T00:26:49.705Z",
+      "post_id": "17939181828428127",
+      "publicado_em": "2026-12-31T00:28:01.896Z"
     },
     {
       "id": "tiktok-comportamento-ressaca-de-ano-novo",
