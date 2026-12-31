@@ -5157,9 +5157,11 @@
       "arquivo": "mosquito-so-pica-voce.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/mosquito-so-pica-voce.mp4",
       "post_id": "6b354c17efeef029ca3117d7",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-31T12:00:00.000Z",
-      "criado_em": "2026-12-30T18:23:19.714Z"
+      "criado_em": "2026-12-30T18:23:19.714Z",
+      "publicado_em": "2026-12-31T12:04:35.173Z",
+      "link": "https://tiktok.com/@pqagenteeassim/video/7725437423844330760"
     },
     {
       "id": "tiktok-consumidor-boleto-vence-no-feriado",
@@ -5171,9 +5173,11 @@
       "arquivo": "boleto-vence-no-feriado.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/boleto-vence-no-feriado.mp4",
       "post_id": "6b354c186fcef7f14c1bb420",
-      "status": "scheduled",
+      "status": "sent",
       "agendado_para": "2026-12-31T12:00:00.000Z",
-      "criado_em": "2026-12-30T18:23:20.650Z"
+      "criado_em": "2026-12-30T18:23:20.650Z",
+      "publicado_em": "2026-12-31T12:04:23.007Z",
+      "link": "https://tiktok.com/@podeissoedu/video/7725437409046842632"
     },
     {
       "id": "instagram-comportamento-vontade-de-morder-bebe",
