@@ -5125,8 +5125,10 @@
       "arquivo": "mosquito-so-pica-voce.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/mosquito-so-pica-voce.mp4",
       "container_id": "18126050128946558",
-      "status": "preparando",
-      "criado_em": "2026-12-31T11:48:04.350Z"
+      "status": "sent",
+      "criado_em": "2026-12-31T11:48:04.350Z",
+      "post_id": "18480512941191128",
+      "publicado_em": "2026-12-31T12:00:09.126Z"
     },
     {
       "id": "instagram-consumidor-boleto-vence-no-feriado",
