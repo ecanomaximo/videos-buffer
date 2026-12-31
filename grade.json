@@ -4933,8 +4933,10 @@
       "arquivo": "ressaca-de-ano-novo.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/ressaca-de-ano-novo.mp4",
       "container_id": "18125947357946558",
-      "status": "preparando",
-      "criado_em": "2026-12-31T00:25:54.693Z"
+      "status": "sent",
+      "criado_em": "2026-12-31T00:25:54.693Z",
+      "post_id": "18078954920784697",
+      "publicado_em": "2026-12-31T00:26:44.491Z"
     },
     {
       "id": "instagram-consumidor-hotel-vendeu-meu-quarto",
