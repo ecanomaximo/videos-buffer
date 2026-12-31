@@ -5233,6 +5233,26 @@
       "buffer_excluido": "6b354c1a066df54c82a47b83"
     },
     {
+      "id": "instagram-comportamento-cidade-mentira-na-testa",
+      "rede": "instagram",
+      "canal": "comportamento",
+      "slug": "cidade-mentira-na-testa",
+      "quando": "2026-12-31T13:00:00-03:00",
+      "legenda": "O que apareceu na testa da Karol? Comenta o seu palpite, que a parte 2 conta.\n\nNessa cidade ninguém consegue mentir: a mentira acende na testa, na frente de todo mundo.\n\nO Edu esqueceu o aniversário da Karol e a testa dele entregou tudo. Só que, no fim, foi a dela que acendeu.\n\n#nessacidade #historiaanimada #mentira",
+      "arquivo": "cidade-mentira-na-testa.mp4",
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/cidade-mentira-na-testa.mp4"
+    },
+    {
+      "id": "instagram-comportamento-cidade-dez-palavras",
+      "rede": "instagram",
+      "canal": "comportamento",
+      "slug": "cidade-dez-palavras",
+      "quando": "2026-12-31T15:00:00-03:00",
+      "legenda": "Com quem você gastaria a sua última palavra? Comenta aqui.\n\nNessa cidade você só fala dez palavras por dia. Passou disso, perde a voz para sempre.\n\nO Edu gastou nove num café. A última salvou a Karol. E aí ela fez o pedido na pior hora possível.\n\n#nessacidade #historiaanimada #amor",
+      "arquivo": "cidade-dez-palavras.mp4",
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/cidade-dez-palavras.mp4"
+    },
+    {
       "id": "instagram-comportamento-fome-virou-briga",
       "rede": "instagram",
       "canal": "comportamento",
@@ -5275,6 +5295,16 @@
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/vo-viaja-de-graca.mp4",
       "status": "studio-agendado",
       "buffer_excluido": "6b35699a066df54c82b281d4"
+    },
+    {
+      "id": "instagram-comportamento-cidade-desculpa-custa-um-ano",
+      "rede": "instagram",
+      "canal": "comportamento",
+      "slug": "cidade-desculpa-custa-um-ano",
+      "quando": "2026-12-31T19:00:00-03:00",
+      "legenda": "Pra quem você gastaria um ano da sua vida? Comenta aqui.\n\nNessa cidade, cada pedido de desculpa custa um ano de vida. Por isso ninguém pede.\n\nO Edu quebrou o vaso da avó da Karol e disse que não ia se desculpar. Um ano depois, chegou uma caixa na porta dela.\n\n#nessacidade #historiaanimada #perdao",
+      "arquivo": "cidade-desculpa-custa-um-ano.mp4",
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/cidade-desculpa-custa-um-ano.mp4"
     },
     {
       "id": "instagram-comportamento-ida-demora-mais-que-volta",
