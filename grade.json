@@ -5293,8 +5293,10 @@
       "arquivo": "vo-viaja-de-graca.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/vo-viaja-de-graca.mp4",
       "container_id": "17931439881306369",
-      "status": "preparando",
-      "criado_em": "2026-12-31T20:42:11.491Z"
+      "status": "sent",
+      "criado_em": "2026-12-31T20:42:11.491Z",
+      "post_id": "18115909091357941",
+      "publicado_em": "2026-12-31T20:45:02.821Z"
     },
     {
       "id": "tiktok-comportamento-fome-virou-briga",
