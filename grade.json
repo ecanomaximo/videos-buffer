@@ -4997,8 +4997,10 @@
       "arquivo": "perna-dormiu-no-vaso.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/perna-dormiu-no-vaso.mp4",
       "container_id": "18125947786946558",
-      "status": "preparando",
-      "criado_em": "2026-12-31T00:28:06.088Z"
+      "status": "sent",
+      "criado_em": "2026-12-31T00:28:06.088Z",
+      "post_id": "18108605390164663",
+      "publicado_em": "2026-12-31T00:29:17.297Z"
     },
     {
       "id": "instagram-consumidor-quebrou-pagou-na-loja",
