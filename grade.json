@@ -5304,10 +5304,8 @@
       "legenda": "Desconfiou da gasolina? O posto é obrigado a fazer o teste na sua frente, de graça.\n\nÉ o teste da proveta. Metade gasolina, metade água com sal: a água puxa o etanol e a camada de baixo cresce. Pelo tamanho dela dá pra saber quanto etanol tem.\n\nO limite de etanol muda por decisão do governo, então pede pro funcionário mostrar a conta e compara com o percentual em vigor.\n\nSe o posto recusar, guarda a nota fiscal e denuncia na ANP, 0800 970 0267.\n\nSalva antes de pegar estrada nas férias.\n\n#gasolina #carro #estrada",
       "arquivo": "posto-teste-da-gasolina.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/posto-teste-da-gasolina.mp4",
-      "post_id": "6b35699b897ea29066b301cc",
-      "status": "scheduled",
-      "agendado_para": "2027-01-01T12:00:00.000Z",
-      "criado_em": "2026-12-30T20:29:16.019Z"
+      "status": "studio-agendado",
+      "buffer_excluido": "6b35699b897ea29066b301cc"
     },
     {
       "id": "instagram-comportamento-dedinho-na-quina",
@@ -5350,10 +5348,8 @@
       "legenda": "A escola pode aumentar a mensalidade, mas só uma vez por ano e com planilha de custos.\n\nA Lei 9.870, de 1999, não põe teto no reajuste. Ela exige que o aumento tenha base em custo e que o valor valha por 12 meses.\n\nO texto do contrato, o valor e o número de vagas por sala precisam ser divulgados pelo menos 45 dias antes do prazo final da matrícula.\n\nAchou alto? Pede a planilha por escrito, junta outros pais e tenta negociar. Sem resposta, Procon.\n\nManda no grupo dos pais antes da matrícula.\n\n#escola #mensalidade #direitodoconsumidor",
       "arquivo": "mensalidade-subiu-demais.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/mensalidade-subiu-demais.mp4",
-      "post_id": "6b35699d066df54c82b28221",
-      "status": "scheduled",
-      "agendado_para": "2027-01-01T15:00:00.000Z",
-      "criado_em": "2026-12-30T20:29:17.833Z"
+      "status": "studio-agendado",
+      "buffer_excluido": "6b35699d066df54c82b28221"
     },
     {
       "id": "instagram-comportamento-ideia-boa-no-banho",
@@ -5396,10 +5392,8 @@
       "legenda": "Comprou a passagem aérea errada? Dá pra desistir em 24 horas sem multa.\n\nA regra é da Anac, artigo 11 da Resolução 400: você pode desistir sem custo em até 24 horas depois de receber o comprovante.\n\nTem uma condição. A compra precisa ter sido feita com pelo menos 7 dias de antecedência do embarque.\n\nPassou das 24 horas, valem as regras da tarifa que você escolheu. Por isso cancela pelo canal oficial e guarda o print com a hora.\n\nSalva antes de comprar sua próxima passagem.\n\n#passagemaerea #viagem #direitodoconsumidor",
       "arquivo": "desisti-da-passagem-em-24h.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/desisti-da-passagem-em-24h.mp4",
-      "post_id": "6b35a10f897ea29066caf830",
-      "status": "scheduled",
-      "agendado_para": "2027-01-01T20:00:00.000Z",
-      "criado_em": "2026-12-31T00:25:52.020Z"
+      "status": "studio-agendado",
+      "buffer_excluido": "6b35a10f897ea29066caf830"
     },
     {
       "id": "instagram-comportamento-ouvido-tampa-na-serra",
@@ -5440,7 +5434,8 @@
       "quando": "2027-01-02T09:00:00-03:00",
       "legenda": "Preço da prateleira diferente do caixa? Você paga o menor dos dois.\n\nÉ o artigo 5º da Lei 10.962, de 2004: se houver dois preços pro mesmo produto, o consumidor paga o menor.\n\nEtiqueta velha é problema da loja. O truque é ter prova: foto da etiqueta com o produto do lado, antes de chegar no caixa.\n\nSó percebeu em casa? Volta com o cupom e a foto. Se não resolverem, Procon.\n\nSalva antes da próxima compra do mês.\n\n#supermercado #economia #direitodoconsumidor",
       "arquivo": "preco-maior-no-caixa.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/preco-maior-no-caixa.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/preco-maior-no-caixa.mp4",
+      "status": "studio-agendado"
     },
     {
       "id": "instagram-comportamento-cebola-faz-chorar",
@@ -5481,7 +5476,8 @@
       "quando": "2027-01-02T12:00:00-03:00",
       "legenda": "Escola não pode segurar histórico nem transferência por causa de mensalidade atrasada.\n\nO artigo 6º da Lei 9.870, de 1999, proíbe reter documento, suspender prova ou aplicar outra punição pedagógica por falta de pagamento.\n\nA dívida continua existindo e a escola pode cobrar. Ela também pode recusar a rematrícula de quem está devendo.\n\nPede o documento por escrito, com data, e guarda a cópia. Se negarem, Procon ou Secretaria de Educação.\n\nManda pra quem vai trocar o filho de escola.\n\n#escola #voltaasaulas #direitodoconsumidor",
       "arquivo": "escola-segurou-o-historico.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/escola-segurou-o-historico.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/escola-segurou-o-historico.mp4",
+      "status": "studio-agendado"
     },
     {
       "id": "instagram-comportamento-fone-se-embola-sozinho",
@@ -5522,7 +5518,8 @@
       "quando": "2027-01-02T17:00:00-03:00",
       "legenda": "Nome escrito errado na passagem aérea? A correção é de graça até o check-in.\n\nEstá no artigo 8º da Resolução 400 da Anac: o erro no nome ou sobrenome deve ser corrigido sem custo, desde que você peça até o check-in.\n\nCorrigir é arrumar a letra. Passar o bilhete pra outra pessoa não pode, porque a passagem é pessoal.\n\nA exceção é o voo internacional com mais de uma companhia. Nesse caso o custo da correção pode ser repassado.\n\nManda pra quem vai viajar com você.\n\n#passagemaerea #viagem #ferias",
       "arquivo": "nome-errado-na-passagem.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/nome-errado-na-passagem.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/nome-errado-na-passagem.mp4",
+      "status": "studio-agendado"
     }
   ]
 }
