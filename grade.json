@@ -5277,8 +5277,10 @@
       "arquivo": "fome-virou-briga.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/fome-virou-briga.mp4",
       "container_id": "18126176461946558",
-      "status": "preparando",
-      "criado_em": "2026-12-31T20:40:56.679Z"
+      "status": "sent",
+      "criado_em": "2026-12-31T20:40:56.679Z",
+      "post_id": "17902080816416435",
+      "publicado_em": "2026-12-31T20:42:07.163Z"
     },
     {
       "id": "instagram-consumidor-vo-viaja-de-graca",
