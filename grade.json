@@ -5425,8 +5425,10 @@
       "arquivo": "mensalidade-subiu-demais.mp4",
       "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/mensalidade-subiu-demais.mp4",
       "container_id": "17931670962306369",
-      "status": "preparando",
-      "criado_em": "2027-01-01T17:28:15.309Z"
+      "status": "sent",
+      "criado_em": "2027-01-01T17:28:15.309Z",
+      "post_id": "18122909564112422",
+      "publicado_em": "2027-01-01T17:29:07.867Z"
     },
     {
       "id": "tiktok-comportamento-dedinho-na-quina",
