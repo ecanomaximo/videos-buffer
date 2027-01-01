@@ -5363,7 +5363,9 @@
       "quando": "2027-01-01T09:00:00-03:00",
       "legenda": "Mesma estrada, mesmo tempo. Então por que a volta parece mais curta?\n\nPesquisadores holandeses testaram isso com ônibus, bicicleta e vídeo. A volta foi percebida como até 22% mais curta, com o mesmo tempo no relógio.\n\nA explicação deles é a expectativa. Na ida a gente é otimista demais e se frustra. Na volta já espera uma viagem longa, e ela surpreende.\n\nQuando avisaram antes que a viagem ia ser longa, o efeito sumiu.\n\nConta: qual viagem pareceu não acabar nunca?\n\n#viagem #ferias #curiosidades",
       "arquivo": "ida-demora-mais-que-volta.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/ida-demora-mais-que-volta.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/ida-demora-mais-que-volta.mp4",
+      "status": "perdido",
+      "erro": "horário passou há mais de 3 h sem publicar"
     },
     {
       "id": "instagram-consumidor-posto-teste-da-gasolina",
@@ -5373,7 +5375,9 @@
       "quando": "2027-01-01T09:00:00-03:00",
       "legenda": "Desconfiou da gasolina? O posto é obrigado a fazer o teste na sua frente, de graça.\n\nÉ o teste da proveta. Metade gasolina, metade água com sal: a água puxa o etanol e a camada de baixo cresce. Pelo tamanho dela dá pra saber quanto etanol tem.\n\nO limite de etanol muda por decisão do governo, então pede pro funcionário mostrar a conta e compara com o percentual em vigor.\n\nSe o posto recusar, guarda a nota fiscal e denuncia na ANP, 0800 970 0267.\n\nSalva antes de pegar estrada nas férias.\n\n#gasolina #carro #estrada",
       "arquivo": "posto-teste-da-gasolina.mp4",
-      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/posto-teste-da-gasolina.mp4"
+      "url": "https://github.com/ecanomaximo/videos-buffer/releases/download/videos/posto-teste-da-gasolina.mp4",
+      "status": "perdido",
+      "erro": "horário passou há mais de 3 h sem publicar"
     },
     {
       "id": "tiktok-comportamento-ida-demora-mais-que-volta",
